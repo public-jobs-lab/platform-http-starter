@@ -1,0 +1,14 @@
+{
+  "name": "Platform HTTP Starter",
+  "dockerComposeFile": "compose.yaml",
+  "service": "platform-http-starter",
+  "workspaceFolder": "/workspace",
+  "shutdownAction": "stopCompose",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}
