@@ -1,0 +1,13 @@
+services:
+  platform-http-starter:
+    build:
+      context: ..
+      dockerfile: .devcontainer/Dockerfile
+    working_dir: /workspace
+    command: sleep infinity
+    volumes:
+      - ..:/workspace
+      - public-jobs-lab-http-starter-maven-cache:/root/.m2
+
+volumes:
+  public-jobs-lab-http-starter-maven-cache:
