@@ -10,15 +10,16 @@
 
 Le **Platform HTTP Starter** fournit les composants HTTP communs utilisés par les microservices de la plateforme.
 
-Il a notamment vocation à centraliser :
+Il centralise notamment :
 
-- les formats de réponses HTTP ;
-- la gestion des erreurs ;
-- les exceptions communes ;
-- les configurations Spring Boot partagées ;
-- les composants techniques réutilisables.
+* les formats de réponses HTTP ;
+* la gestion des erreurs ;
+* les configurations Spring Boot partagées ;
+* les composants techniques réutilisables.
 
-Cette bibliothèque ne contient aucun métier.
+Les composants sont enregistrés automatiquement grâce au mécanisme d'auto-configuration de Spring Boot.
+
+Cette bibliothèque ne contient aucune logique métier.
 
 Elle est conçue pour être intégrée comme dépendance dans les différents microservices de **Public Jobs Lab**.
 
@@ -129,7 +130,9 @@ Toute la documentation du projet est disponible dans le dossier :
 docs/
 ```
 
-Elle sera enrichie progressivement au fil du développement.
+Elle décrit les choix d'architecture et les conventions du projet.
+
+La documentation évolue en même temps que le code.
 
 ---
 
@@ -137,13 +140,13 @@ Elle sera enrichie progressivement au fil du développement.
 
 Le projet suit les principes suivants :
 
-- Docker First
-- Bibliothèque autonome
-- Spring Boot Starter
-- You Aren't Gonna Need It (YAGNI)
-- Conventional Commits
-- Tests systématiques
-- Documentation synchronisée avec le code
+* Docker First
+* Bibliothèque autonome
+* Spring Boot Starter
+* You Aren't Gonna Need It (YAGNI)
+* Conventional Commits
+* Tests systématiques
+* Documentation synchronisée avec le code
 
 ---
 

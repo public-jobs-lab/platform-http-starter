@@ -14,7 +14,26 @@
 
     <groupId>io.github.publicjobslab</groupId>
     <artifactId>platform-http-starter</artifactId>
-    <version>1.0.0</version>
+    <version>0.1.0-SNAPSHOT</version>
+
+    <name>Platform HTTP Starter</name>
+    <description>Common HTTP components for Public Jobs Lab microservices.</description>
+    <url>https://github.com/public-jobs-lab/platform-http-starter</url>
+
+    <licenses>
+        <license>
+            <name>MIT License</name>
+            <url>https://opensource.org/licenses/MIT</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
+    <scm>
+        <connection>scm:git:https://github.com/public-jobs-lab/platform-http-starter.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com/public-jobs-lab/platform-http-starter.git</developerConnection>
+        <url>https://github.com/public-jobs-lab/platform-http-starter</url>
+        <tag>HEAD</tag>
+    </scm>
 
     <properties>
         <java.version>25</java.version>
@@ -24,7 +43,12 @@
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-webmvc</artifactId>
-            <optional>true</optional>
+        </dependency>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-webmvc-test</artifactId>
+            <scope>test</scope>
         </dependency>
 
         <dependency>
@@ -33,5 +57,13 @@
             <scope>test</scope>
         </dependency>
     </dependencies>
+
+    <distributionManagement>
+        <repository>
+            <id>github</id>
+            <name>GitHub Packages</name>
+            <url>https://maven.pkg.github.com/public-jobs-lab/platform-http-starter</url>
+        </repository>
+    </distributionManagement>
 
 </project>
