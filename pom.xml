@@ -14,7 +14,7 @@
 
     <groupId>io.github.publicjobslab</groupId>
     <artifactId>platform-http-starter</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
+    <version>0.1.0</version>
 
     <name>Platform HTTP Starter</name>
     <description>Common HTTP components for Public Jobs Lab microservices.</description>
